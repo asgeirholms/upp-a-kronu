@@ -1,0 +1,19 @@
+{
+  "name": "Invented CSV layout, a starting point to copy",
+  "status": "example",
+  "evidence": "None. The column names are made up and match no particular bank.",
+  "format": "csv",
+  "encoding": "utf-8-sig",
+  "delimiter": ";",
+  "header_row": 1,
+  "columns": {
+    "date": "Dagsetning",
+    "description": "Skýring",
+    "reference": "Tilvísun",
+    "amount": "Upphæð",
+    "balance": "Staða"
+  },
+  "date_format": "DD.MM.YYYY",
+  "decimal": ",",
+  "currency": "ISK"
+}

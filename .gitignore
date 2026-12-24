@@ -1,0 +1,144 @@
+# Private by default. This folder holds a company's real books next to public code, so
+# whole file types are ignored everywhere and the few public ones are let back in below.
+# If a new public file is ignored by mistake, add an exception; do not loosen a rule.
+# Letters in [Aa] pairs match either case, because git is case-sensitive on Linux.
+# tests/test_check_private.py checks both lists.
+
+# ---------------------------------------------------------------------------
+# Folders. Every folder at the root is private, whatever it is called, because a period
+# folder can have any name. Only these are public. Add a new public folder to the list.
+# ---------------------------------------------------------------------------
+/*/
+!/.claude/
+!/.github/
+!/banks/
+!/docs/
+!/rules/
+!/scripts/
+!/tests/
+
+# Known folders with real bookkeeping data, also when they are links and not folders.
+# The leading slash means the root only, so .claude/skills/vsk/ is not affected.
+/[Dd][Aa][Tt][Aa]
+/[Rr][Ee][Cc][Ee][Ii][Pp][Tt][Ss]
+/[Oo][Uu][Tt][Pp][Uu][Tt]
+/[Vv][Ss][Kk]
+/[Ii][Nn][Bb][Oo][Xx]
+/[Rr][Ee][Pp][Oo][Rr][Tt][Ss]
+/*[Aa][Uu][Dd][Ii][Tt]*/
+[Bb][Aa][Nn][Kk]-[Ff][Ii][Ll][Ee][Ss]/
+[Ss][Cc][Rr][Ee][Ee][Nn][Ss][Hh][Oo][Tt][Ss]/
+
+# Anything at the root that starts with a year: 2026/, 2026-09/, 2026-09-01/, "2026-09 - x"
+/[12][0-9][0-9][0-9]*
+
+# ---------------------------------------------------------------------------
+# File types that bank exports, receipts, reports and API data come in
+# ---------------------------------------------------------------------------
+*.[Xx][Mm][Ll]
+*.[Tt][Xx][Tt]
+*.[Jj][Ss][Oo][Nn]
+*.[Jj][Ss][Oo][Nn][Ll]
+*.[Hh][Tt][Mm]
+*.[Hh][Tt][Mm][Ll]
+*.[Cc][Ss][Vv]
+*.[Tt][Ss][Vv]
+*.[Xx][Ll][Ss]
+*.[Xx][Ll][Ss][XxMmBb]
+*.[Oo][Dd][Ss]
+*.[Dd][Oo][Cc]
+*.[Dd][Oo][Cc][Xx]
+*.[Pp][Dd][Ff]
+*.[Zz][Ii][Pp]
+*.7[Zz]
+*.[Rr][Aa][Rr]
+*.[Ee][Mm][Ll]
+*.[Mm][Ss][Gg]
+*.[Ii][Cc][Ss]
+*.[Jj][Pp][Gg]
+*.[Jj][Pp][Ee][Gg]
+*.[Pp][Nn][Gg]
+*.[Gg][Ii][Ff]
+*.[Ww][Ee][Bb][Pp]
+*.[Tt][Ii][Ff]
+*.[Tt][Ii][Ff][Ff]
+*.[Hh][Ee][Ii][Cc]
+*.[Bb][Aa][Kk]
+*.[Oo][Ff][Xx]
+*.[Qq][Ff][Xx]
+*.[Qq][Ii][Ff]
+*.[Ss][Tt][Aa]
+*.[Mm][Tt]940
+*.940
+*.[Nn][Uu][Mm][Bb][Ee][Rr][Ss]
+*.[Pp][Aa][Gg][Ee][Ss]
+*.[Rr][Tt][Ff]
+*.[Mm][Hh][Tt]
+*.[Mm][Hh][Tt][Mm][Ll]
+*.[Gg][Zz]
+*.[Tt][Aa][Rr]
+*.[Tt][Gg][Zz]
+*.[Ss][Qq][Ll][Ii][Tt][Ee]
+*.[Dd][Bb]
+*.[Ll][Oo][Gg]
+*.[Hh][Ee][Ii][Ff]
+*.[Aa][Vv][Ii][Ff]
+*.[Bb][Mm][Pp]
+*.[Ss][Vv][Gg]
+*.[Dd][Oo][Cc][Mm]
+*.[Pp]7[Mm]
+[Rr]econ-report*.md
+[Rr]emaining-actions*.md
+[Vv]sk-report*.md
+[Aa][Cc][Cc][Oo][Uu][Nn][Tt][Tt][Rr][Aa][Nn][Ss][Aa][Cc][Tt][Ii][Oo][Nn][Ss]*
+[Cc][Rr][Ee][Dd][Ii][Tt][Cc][Aa][Rr][Dd][Tt][Rr][Aa][Nn][Ss][Aa][Cc][Tt][Ii][Oo][Nn][Ss]*
+
+# ---------------------------------------------------------------------------
+# Public files of those types
+# ---------------------------------------------------------------------------
+!/requirements*.txt
+!/.claude/settings.json
+!/banks/*.json
+!/rules/*.json
+!/docs/images/**
+!/docs/demo/**
+!/scripts/report_assets/**
+!/tests/fixtures/**
+
+# ---------------------------------------------------------------------------
+# Never public, not even inside the folders above
+# ---------------------------------------------------------------------------
+.[Ee][Nn][Vv]*
+!/.env.example
+*.[Pp][Ee][Mm]
+*.[Kk][Ee][Yy]
+.token-cache*
+.tmp-*
+[Dd][Ee][Cc][Ii][Ss][Ii][Oo][Nn][Ss]*.[Jj][Ss][Oo][Nn]
+
+# Your company's facts. Copy company.example.md to company.md and fill it in.
+*[Cc][Oo][Mm][Pp][Aa][Nn][Yy]*.[Mm][Dd]*
+!/company.example.md
+
+# ---------------------------------------------------------------------------
+# Python, editors, operating systems
+# ---------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# ---------------------------------------------------------------------------
+# Claude Code local state (the skills and settings.json are committed)
+# ---------------------------------------------------------------------------
+.claude/settings.local.json
+.claude/local/
+.claude/worktrees/

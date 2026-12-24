@@ -1,0 +1,16 @@
+# Metadata and test settings only. The scripts run from this folder and are not packaged;
+# runtime dependencies are in requirements.txt.
+[project]
+name = "upp-a-kronu"
+version = "0.1.0"
+description = "Unofficial Claude Code workspace for reconciling Payday (payday.is) books against Icelandic bank exports"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+
+[tool.uv]
+managed = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-p no:cacheprovider"

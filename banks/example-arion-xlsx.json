@@ -1,0 +1,15 @@
+{
+  "name": "Arion banki Excel statement, not confirmed",
+  "status": "example",
+  "evidence": "https://github.com/thorsanchez/arionbanki-eydsluyfirlit reads an Arion Excel file with headings on row 4 and columns Date, Amount and Explanation. The date format, decimal separator and currency here are assumptions. Nobody has tested this profile with a real file.",
+  "format": "xlsx",
+  "header_row": 4,
+  "columns": {
+    "date": "Date",
+    "description": "Explanation",
+    "amount": "Amount"
+  },
+  "date_format": "DD.MM.YYYY",
+  "decimal": ",",
+  "currency": "ISK"
+}

@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.png binary
+*.gif binary
+*.webp binary
+*.xlsx binary
+*.pdf binary
+# Bank exports keep their own encoding and line endings
+tests/fixtures/** -text

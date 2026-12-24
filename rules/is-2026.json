@@ -1,0 +1,1437 @@
+{
+ "year": 2026,
+ "country": "IS",
+ "checked": "2026-12-24",
+ "entries": [
+  {
+   "id": "vat-standard",
+   "topic": "vat",
+   "title_is": "Almennt þrep",
+   "title_en": "Standard rate",
+   "value": 24,
+   "unit": "percent",
+   "value_2025": 24,
+   "effective": null,
+   "status": "unchanged",
+   "sources": [
+    "https://web.archive.org/web/20261030081915/https://www.skatturinn.is/atvinnurekstur/virdisaukaskattur/skattskylda-og-skattprosentur/",
+    "https://web.archive.org/web/20251127064635/https://www.skatturinn.is/atvinnurekstur/virdisaukaskattur/skattskylda-og-skattprosentur/"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "vat-reduced",
+   "topic": "vat",
+   "title_is": "Neðra þrep",
+   "title_en": "Reduced rate",
+   "value": 11,
+   "unit": "percent",
+   "value_2025": 11,
+   "effective": null,
+   "status": "unchanged",
+   "sources": [
+    "https://web.archive.org/web/20261030081915/https://www.skatturinn.is/atvinnurekstur/virdisaukaskattur/skattskylda-og-skattprosentur/",
+    "https://web.archive.org/web/20251127064635/https://www.skatturinn.is/atvinnurekstur/virdisaukaskattur/skattskylda-og-skattprosentur/"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "vat-fuel-temporary",
+   "topic": "vat",
+   "title_is": "Tímabundinn VSK af eldsneyti, 1. maí til 31. ágúst 2026",
+   "title_en": "Temporary VAT on fuel, 1 May to 31 August 2026",
+   "value": 11,
+   "unit": "percent",
+   "value_2025": 24,
+   "effective": "2026-05-01",
+   "status": "enacted",
+   "sources": [
+    "https://adverts.stjornartidindi.is/A_nr_34_2026.pdf",
+    "https://web.archive.org/web/20251127064635/https://www.skatturinn.is/atvinnurekstur/virdisaukaskattur/skattskylda-og-skattprosentur/"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "vat-registration-limit",
+   "topic": "vat",
+   "title_is": "Skráningarmörk VSK",
+   "title_en": "VAT registration limit",
+   "value": 2000000,
+   "unit": "ISK/12 months",
+   "value_2025": 2000000,
+   "effective": null,
+   "status": "unchanged",
+   "sources": [
+    "https://web.archive.org/web/20261030081915/https://www.skatturinn.is/atvinnurekstur/virdisaukaskattur/skattskylda-og-skattprosentur/",
+    "https://web.archive.org/web/20251127064635/https://www.skatturinn.is/atvinnurekstur/virdisaukaskattur/skattskylda-og-skattprosentur/"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "vat-annual-limit",
+   "topic": "vat",
+   "title_is": "Ársskil VSK, velta undir",
+   "title_en": "Annual VAT filing, sales below",
+   "value": 4000000,
+   "unit": "ISK/year",
+   "value_2025": 4000000,
+   "effective": null,
+   "status": "unchanged",
+   "sources": [
+    "https://files.reglugerd.is/pdf/0667-1995/current",
+    "https://web.archive.org/web/20261101110107/https://www.skatturinn.is/atvinnurekstur/virdisaukaskattur/uppgjor-og-skil/",
+    "https://web.archive.org/web/20251026111259/https://www.skatturinn.is/atvinnurekstur/virdisaukaskattur/uppgjor-og-skil/"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "vat-lagoons",
+   "topic": "vat",
+   "title_is": "Aðgangur að baðlónum, gufuböðum og heilsulindum",
+   "title_en": "Entry to bathing lagoons, saunas and spas",
+   "value": 11,
+   "unit": "percent",
+   "value_2025": 11,
+   "effective": null,
+   "status": "unchanged",
+   "sources": [
+    "https://web.archive.org/web/20261030081915/https://www.skatturinn.is/atvinnurekstur/virdisaukaskattur/skattskylda-og-skattprosentur/",
+    "https://web.archive.org/web/20251127064635/https://www.skatturinn.is/atvinnurekstur/virdisaukaskattur/skattskylda-og-skattprosentur/"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "vat-housing-refund",
+   "topic": "vat",
+   "title_is": "Endurgreiðsla VSK af vinnu við íbúðarhúsnæði",
+   "title_en": "VAT refund on labour on residential housing",
+   "value": 35,
+   "unit": "percent",
+   "value_2025": 35,
+   "effective": null,
+   "status": "unchanged",
+   "sources": [
+    "https://web.archive.org/web/20260930085215/https://www.skatturinn.is/atvinnurekstur/skattamal/endurgreidslur-virdisaukaskatts/vegna-ibudarhusnaedis/",
+    "https://web.archive.org/web/20261014001422/https://www.skatturinn.is/einstaklingar/helstutolur/2026/",
+    "https://web.archive.org/web/20251025152650/https://www.skatturinn.is/atvinnurekstur/skattamal/endurgreidslur-virdisaukaskatts/vegna-ibudarhusnaedis/"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "payroll-credit",
+   "topic": "payroll",
+   "title_is": "Persónuafsláttur",
+   "title_en": "Personal tax credit",
+   "value": 72492,
+   "unit": "ISK/month",
+   "value_2025": 68691,
+   "effective": "2026-01-01",
+   "status": "published",
+   "sources": [
+    "https://adverts.stjornartidindi.is/B_nr_1521_2025.pdf",
+    "https://adverts.stjornartidindi.is/B_nr_1665_2024.pdf",
+    "https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2025/12/22/Breytingar-a-stadgreidslu-um-aramotin/",
+    "https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2024/12/20/Breytingar-a-stadgreidslu-um-aramotin-/"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "payroll-bracket-1",
+   "topic": "payroll",
+   "title_is": "Staðgreiðsla, 1. þrep",
+   "title_en": "Withholding, bracket 1",
+   "value": 31.49,
+   "unit": "percent",
+   "value_2025": 31.49,
+   "effective": "2026-01-01",
+   "status": "published",
+   "sources": [
+    "https://adverts.stjornartidindi.is/B_nr_1521_2025.pdf",
+    "https://adverts.stjornartidindi.is/B_nr_1665_2024.pdf",
+    "https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2025/12/22/Breytingar-a-stadgreidslu-um-aramotin/",
+    "https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2024/12/20/Breytingar-a-stadgreidslu-um-aramotin-/"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "payroll-bracket-2",
+   "topic": "payroll",
+   "title_is": "Staðgreiðsla, 2. þrep",
+   "title_en": "Withholding, bracket 2",
+   "value": 37.99,
+   "unit": "percent",
+   "value_2025": 37.99,
+   "effective": "2026-01-01",
+   "status": "published",
+   "sources": [
+    "https://adverts.stjornartidindi.is/B_nr_1521_2025.pdf",
+    "https://adverts.stjornartidindi.is/B_nr_1665_2024.pdf",
+    "https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2025/12/22/Breytingar-a-stadgreidslu-um-aramotin/",
+    "https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2024/12/20/Breytingar-a-stadgreidslu-um-aramotin-/"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "payroll-bracket-2-from",
+   "topic": "payroll",
+   "title_is": "2. þrep, laun yfir",
+   "title_en": "Bracket 2, income above",
+   "value": 498122,
+   "unit": "ISK/month",
+   "value_2025": 472005,
+   "effective": "2026-01-01",
+   "status": "published",
+   "sources": [
+    "https://adverts.stjornartidindi.is/B_nr_1521_2025.pdf",
+    "https://adverts.stjornartidindi.is/B_nr_1665_2024.pdf",
+    "https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2026-12-23-breytingar-a-stadgreidslu-um-aramotin/",
+    "https://island.is/s/skatturinn/frett/skatthlutfall-skattthrep-og-personuafslattur-arsins-2026-22-12-2025",
+    "https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2025/12/22/Breytingar-a-stadgreidslu-um-aramotin/",
+    "https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2024/12/20/Breytingar-a-stadgreidslu-um-aramotin-/"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "payroll-bracket-3",
+   "topic": "payroll",
+   "title_is": "Staðgreiðsla, 3. þrep",
+   "title_en": "Withholding, bracket 3",
+   "value": 46.29,
+   "unit": "percent",
+   "value_2025": 46.29,
+   "effective": "2026-01-01",
+   "status": "published",
+   "sources": [
+    "https://adverts.stjornartidindi.is/B_nr_1521_2025.pdf",
+    "https://adverts.stjornartidindi.is/B_nr_1665_2024.pdf",
+    "https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2025/12/22/Breytingar-a-stadgreidslu-um-aramotin/",
+    "https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2024/12/20/Breytingar-a-stadgreidslu-um-aramotin-/"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "payroll-bracket-3-from",
+   "topic": "payroll",
+   "title_is": "3. þrep, laun yfir",
+   "title_en": "Bracket 3, income above",
+   "value": 1398450,
+   "unit": "ISK/month",
+   "value_2025": 1325127,
+   "effective": "2026-01-01",
+   "status": "published",
+   "sources": [
+    "https://adverts.stjornartidindi.is/B_nr_1521_2025.pdf",
+    "https://adverts.stjornartidindi.is/B_nr_1665_2024.pdf",
+    "https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2025/12/22/Breytingar-a-stadgreidslu-um-aramotin/",
+    "https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2024/12/20/Breytingar-a-stadgreidslu-um-aramotin-/"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "payroll-levy",
+   "topic": "payroll",
+   "title_is": "Tryggingagjald",
+   "title_en": "Payroll tax (tryggingagjald)",
+   "value": 6.35,
+   "unit": "percent",
+   "value_2025": 6.35,
+   "effective": "2026-01-01",
+   "status": "published",
+   "sources": [
+    "https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2025/12/22/Breytingar-a-stadgreidslu-um-aramotin/",
+    "https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2024/12/20/Breytingar-a-stadgreidslu-um-aramotin-/"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "payroll-pension-employee",
+   "topic": "payroll",
+   "title_is": "Lífeyrissjóður, iðgjald launamanns",
+   "title_en": "Pension, employee share",
+   "value": 4,
+   "unit": "percent",
+   "value_2025": 4,
+   "effective": null,
+   "status": "unchanged",
+   "sources": [
+    "https://web.archive.org/web/20260814095953id_/https://sa.is/vinnumarkadsvefur/starfsmannamal/laun-og-launakostnadur/lifeyrissjodur",
+    "https://web.archive.org/web/20251013162239id_/https://www.sa.is/vinnumarkadsvefur/starfsmannamal/laun-og-launakostnadur/lifeyrissjodur",
+    "https://sa.is/vinnumarkadsvefur/starfsmannamal/laun-og-launakostnadur/lifeyrissjodur"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "payroll-pension-employer",
+   "topic": "payroll",
+   "title_is": "Lífeyrissjóður, mótframlag",
+   "title_en": "Pension, employer share",
+   "value": 11.5,
+   "unit": "percent",
+   "value_2025": 11.5,
+   "effective": null,
+   "status": "unchanged",
+   "sources": [
+    "https://web.archive.org/web/20260814095953id_/https://sa.is/vinnumarkadsvefur/starfsmannamal/laun-og-launakostnadur/lifeyrissjodur",
+    "https://web.archive.org/web/20251013162239id_/https://www.sa.is/vinnumarkadsvefur/starfsmannamal/laun-og-launakostnadur/lifeyrissjodur",
+    "https://sa.is/vinnumarkadsvefur/starfsmannamal/laun-og-launakostnadur/lifeyrissjodur"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "payroll-wage-increase",
+   "topic": "payroll",
+   "title_is": "Almenn launahækkun í samningum SA",
+   "title_en": "General wage increase in SA agreements",
+   "value": 3.5,
+   "unit": "percent",
+   "value_2025": 3.5,
+   "effective": "2026-01-01",
+   "status": "published",
+   "sources": [
+    "https://sa.is/vinnumarkadsvefur/kjarasamningar/kjarasamningar-spurt-og-svarad/",
+    "https://www.vr.is/kjaramal/laun/launahaekkanir-yfirlit/"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "salary-a1",
+   "topic": "presumed-salary",
+   "title_is": "A(1) Sérfræðingur, fleiri en 15 starfsmenn",
+   "title_en": "A(1) Specialist, more than 15 staff",
+   "value": 2397000,
+   "unit": "ISK/month",
+   "value_2025": 2226000,
+   "effective": "2026-01-01",
+   "status": "published",
+   "sources": [
+    "https://adverts.stjornartidindi.is/B_nr_1558_2025.pdf",
+    "https://adverts.stjornartidindi.is/B_nr_1635_2024.pdf"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "salary-a2",
+   "topic": "presumed-salary",
+   "title_is": "A(2) Sérfræðingur, 10–15 starfsmenn (læknar, lögfræðingar, endurskoðendur, fjármálaráðgjafar, verkfræðingar o.fl.: 3–15)",
+   "title_en": "A(2) Specialist, 10–15 staff (doctors, lawyers, auditors, financial advisers, engineers and some others: 3–15)",
+   "value": 2158000,
+   "unit": "ISK/month",
+   "value_2025": 2004000,
+   "effective": "2026-01-01",
+   "status": "published",
+   "sources": [
+    "https://adverts.stjornartidindi.is/B_nr_1558_2025.pdf",
+    "https://adverts.stjornartidindi.is/B_nr_1635_2024.pdf"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "salary-a3",
+   "topic": "presumed-salary",
+   "title_is": "A(3) Sérfræðingur, 6–9 starfsmenn (sömu stéttir og í A(2): einir eða með tvo eða færri)",
+   "title_en": "A(3) Specialist, 6–9 staff (the professions named in A(2): alone or up to two)",
+   "value": 2038000,
+   "unit": "ISK/month",
+   "value_2025": 1892000,
+   "effective": "2026-01-01",
+   "status": "published",
+   "sources": [
+    "https://adverts.stjornartidindi.is/B_nr_1558_2025.pdf",
+    "https://adverts.stjornartidindi.is/B_nr_1635_2024.pdf"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "salary-a4",
+   "topic": "presumed-salary",
+   "title_is": "A(4) Sérfræðingur, 2–5 starfsmenn (tannlæknar: 0–5)",
+   "title_en": "A(4) Specialist, 2–5 staff (dentists: 0–5)",
+   "value": 1917000,
+   "unit": "ISK/month",
+   "value_2025": 1780000,
+   "effective": "2026-01-01",
+   "status": "published",
+   "sources": [
+    "https://adverts.stjornartidindi.is/B_nr_1558_2025.pdf",
+    "https://adverts.stjornartidindi.is/B_nr_1635_2024.pdf"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "salary-a5",
+   "topic": "presumed-salary",
+   "title_is": "A(5) Sérfræðingur, einn eða með 1–2 starfsmenn",
+   "title_en": "A(5) Specialist, alone or with 1–2 staff",
+   "value": 1679000,
+   "unit": "ISK/month",
+   "value_2025": 1559000,
+   "effective": "2026-01-01",
+   "status": "published",
+   "sources": [
+    "https://adverts.stjornartidindi.is/B_nr_1558_2025.pdf",
+    "https://adverts.stjornartidindi.is/B_nr_1635_2024.pdf"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "salary-a6",
+   "topic": "presumed-salary",
+   "title_is": "A(6) Sérfræðingur sem starfar einn, sjá skilyrði um aðkeypta vinnu",
+   "title_en": "A(6) Specialist working alone, see the condition on bought-in labour",
+   "value": 1440000,
+   "unit": "ISK/month",
+   "value_2025": 1337000,
+   "effective": "2026-01-01",
+   "status": "published",
+   "sources": [
+    "https://adverts.stjornartidindi.is/B_nr_1558_2025.pdf",
+    "https://adverts.stjornartidindi.is/B_nr_1635_2024.pdf"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "salary-a9",
+   "topic": "presumed-salary",
+   "title_is": "A(9) Sérfræðingur, fyrsta ár í fyrsta rekstri",
+   "title_en": "A(9) Specialist, first year of a first business",
+   "value": 1199000,
+   "unit": "ISK/month",
+   "value_2025": 1113000,
+   "effective": "2026-01-01",
+   "status": "published",
+   "sources": [
+    "https://adverts.stjornartidindi.is/B_nr_1558_2025.pdf",
+    "https://adverts.stjornartidindi.is/B_nr_1635_2024.pdf"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "salary-b1",
+   "topic": "presumed-salary",
+   "title_is": "B(1) Almennur rekstur, fleiri en 15 starfsmenn",
+   "title_en": "B(1) General business, more than 15 staff",
+   "value": 2016000,
+   "unit": "ISK/month",
+   "value_2025": 1872000,
+   "effective": "2026-01-01",
+   "status": "published",
+   "sources": [
+    "https://adverts.stjornartidindi.is/B_nr_1558_2025.pdf",
+    "https://adverts.stjornartidindi.is/B_nr_1635_2024.pdf"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "salary-b2",
+   "topic": "presumed-salary",
+   "title_is": "B(2) Almennur rekstur, 10–15 starfsmenn",
+   "title_en": "B(2) General business, 10–15 staff",
+   "value": 1812000,
+   "unit": "ISK/month",
+   "value_2025": 1682000,
+   "effective": "2026-01-01",
+   "status": "published",
+   "sources": [
+    "https://adverts.stjornartidindi.is/B_nr_1558_2025.pdf",
+    "https://adverts.stjornartidindi.is/B_nr_1635_2024.pdf"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "salary-b3",
+   "topic": "presumed-salary",
+   "title_is": "B(3) Almennur rekstur, 6–9 starfsmenn",
+   "title_en": "B(3) General business, 6–9 staff",
+   "value": 1508000,
+   "unit": "ISK/month",
+   "value_2025": 1400000,
+   "effective": "2026-01-01",
+   "status": "published",
+   "sources": [
+    "https://adverts.stjornartidindi.is/B_nr_1558_2025.pdf",
+    "https://adverts.stjornartidindi.is/B_nr_1635_2024.pdf"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "salary-b4",
+   "topic": "presumed-salary",
+   "title_is": "B(4) Almennur rekstur, 2–5 starfsmenn",
+   "title_en": "B(4) General business, 2–5 staff",
+   "value": 1173000,
+   "unit": "ISK/month",
+   "value_2025": 1089000,
+   "effective": "2026-01-01",
+   "status": "published",
+   "sources": [
+    "https://adverts.stjornartidindi.is/B_nr_1558_2025.pdf",
+    "https://adverts.stjornartidindi.is/B_nr_1635_2024.pdf"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "salary-b5",
+   "topic": "presumed-salary",
+   "title_is": "B(5) Almennur rekstur, færri en 2 starfsmenn",
+   "title_en": "B(5) General business, fewer than 2 staff",
+   "value": 933000,
+   "unit": "ISK/month",
+   "value_2025": 866000,
+   "effective": "2026-01-01",
+   "status": "published",
+   "sources": [
+    "https://adverts.stjornartidindi.is/B_nr_1558_2025.pdf",
+    "https://adverts.stjornartidindi.is/B_nr_1635_2024.pdf"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "salary-b9",
+   "topic": "presumed-salary",
+   "title_is": "B(9) Almennur rekstur, fyrsta ár í fyrsta rekstri",
+   "title_en": "B(9) General business, first year of a first business",
+   "value": 681000,
+   "unit": "ISK/month",
+   "value_2025": 632000,
+   "effective": "2026-01-01",
+   "status": "published",
+   "sources": [
+    "https://adverts.stjornartidindi.is/B_nr_1558_2025.pdf",
+    "https://adverts.stjornartidindi.is/B_nr_1635_2024.pdf"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "salary-c1",
+   "topic": "presumed-salary",
+   "title_is": "C(1) Miðlun, listir, sala, kennsla o.fl., fleiri en 15 starfsmenn",
+   "title_en": "C(1) Media, arts, sales, teaching etc., more than 15 staff",
+   "value": 1947000,
+   "unit": "ISK/month",
+   "value_2025": 1808000,
+   "effective": "2026-01-01",
+   "status": "published",
+   "sources": [
+    "https://adverts.stjornartidindi.is/B_nr_1558_2025.pdf",
+    "https://adverts.stjornartidindi.is/B_nr_1635_2024.pdf"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "salary-c2",
+   "topic": "presumed-salary",
+   "title_is": "C(2) Miðlun, listir, sala, kennsla o.fl., 10–15 starfsmenn",
+   "title_en": "C(2) Media, arts, sales, teaching etc., 10–15 staff",
+   "value": 1823000,
+   "unit": "ISK/month",
+   "value_2025": 1693000,
+   "effective": "2026-01-01",
+   "status": "published",
+   "sources": [
+    "https://adverts.stjornartidindi.is/B_nr_1558_2025.pdf",
+    "https://adverts.stjornartidindi.is/B_nr_1635_2024.pdf"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "salary-c3",
+   "topic": "presumed-salary",
+   "title_is": "C(3) Miðlun, listir, sala, kennsla o.fl., 6–9 starfsmenn",
+   "title_en": "C(3) Media, arts, sales, teaching etc., 6–9 staff",
+   "value": 1706000,
+   "unit": "ISK/month",
+   "value_2025": 1584000,
+   "effective": "2026-01-01",
+   "status": "published",
+   "sources": [
+    "https://adverts.stjornartidindi.is/B_nr_1558_2025.pdf",
+    "https://adverts.stjornartidindi.is/B_nr_1635_2024.pdf"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "salary-c4",
+   "topic": "presumed-salary",
+   "title_is": "C(4) Miðlun, listir, sala, kennsla o.fl., 2–5 starfsmenn",
+   "title_en": "C(4) Media, arts, sales, teaching etc., 2–5 staff",
+   "value": 1356000,
+   "unit": "ISK/month",
+   "value_2025": 1259000,
+   "effective": "2026-01-01",
+   "status": "published",
+   "sources": [
+    "https://adverts.stjornartidindi.is/B_nr_1558_2025.pdf",
+    "https://adverts.stjornartidindi.is/B_nr_1635_2024.pdf"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "salary-c5",
+   "topic": "presumed-salary",
+   "title_is": "C(5) Miðlun, listir, sala, kennsla o.fl., færri en 2 starfsmenn",
+   "title_en": "C(5) Media, arts, sales, teaching etc., fewer than 2 staff",
+   "value": 1129000,
+   "unit": "ISK/month",
+   "value_2025": 1048000,
+   "effective": "2026-01-01",
+   "status": "published",
+   "sources": [
+    "https://adverts.stjornartidindi.is/B_nr_1558_2025.pdf",
+    "https://adverts.stjornartidindi.is/B_nr_1635_2024.pdf"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "salary-c6",
+   "topic": "presumed-salary",
+   "title_is": "C(6) Miðlun, listir, sala, kennsla o.fl., einn án aðkeyptrar vinnu",
+   "title_en": "C(6) Media, arts, sales, teaching etc., alone with no bought-in labour",
+   "value": 795000,
+   "unit": "ISK/month",
+   "value_2025": 738000,
+   "effective": "2026-01-01",
+   "status": "published",
+   "sources": [
+    "https://adverts.stjornartidindi.is/B_nr_1558_2025.pdf",
+    "https://adverts.stjornartidindi.is/B_nr_1635_2024.pdf"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "salary-c9",
+   "topic": "presumed-salary",
+   "title_is": "C(9) Miðlun, listir, sala, kennsla o.fl., fyrsta ár í fyrsta rekstri",
+   "title_en": "C(9) Media, arts, sales, teaching etc., first year of a first business",
+   "value": 709000,
+   "unit": "ISK/month",
+   "value_2025": 658000,
+   "effective": "2026-01-01",
+   "status": "published",
+   "sources": [
+    "https://adverts.stjornartidindi.is/B_nr_1558_2025.pdf",
+    "https://adverts.stjornartidindi.is/B_nr_1635_2024.pdf"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "salary-d1",
+   "topic": "presumed-salary",
+   "title_is": "D(1) Iðnaðarmaður, 2–5 starfsmenn",
+   "title_en": "D(1) Tradesperson, 2–5 staff",
+   "value": 969000,
+   "unit": "ISK/month",
+   "value_2025": 900000,
+   "effective": "2026-01-01",
+   "status": "published",
+   "sources": [
+    "https://adverts.stjornartidindi.is/B_nr_1558_2025.pdf",
+    "https://adverts.stjornartidindi.is/B_nr_1635_2024.pdf"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "salary-d2",
+   "topic": "presumed-salary",
+   "title_is": "D(2) Iðnaðarmaður, færri en 2 starfsmenn",
+   "title_en": "D(2) Tradesperson, fewer than 2 staff",
+   "value": 813000,
+   "unit": "ISK/month",
+   "value_2025": 755000,
+   "effective": "2026-01-01",
+   "status": "published",
+   "sources": [
+    "https://adverts.stjornartidindi.is/B_nr_1558_2025.pdf",
+    "https://adverts.stjornartidindi.is/B_nr_1635_2024.pdf"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "salary-d9",
+   "topic": "presumed-salary",
+   "title_is": "D(9) Iðnaðarmaður, fyrsta ár í fyrsta rekstri",
+   "title_en": "D(9) Tradesperson, first year of a first business",
+   "value": 589000,
+   "unit": "ISK/month",
+   "value_2025": 547000,
+   "effective": "2026-01-01",
+   "status": "published",
+   "sources": [
+    "https://adverts.stjornartidindi.is/B_nr_1558_2025.pdf",
+    "https://adverts.stjornartidindi.is/B_nr_1635_2024.pdf"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "salary-e1",
+   "topic": "presumed-salary",
+   "title_is": "E(1) Stjórnandi vinnuvéla eða bifreiða, 2–5 starfsmenn",
+   "title_en": "E(1) Machine operator or driver, 2–5 staff",
+   "value": 886000,
+   "unit": "ISK/month",
+   "value_2025": 823000,
+   "effective": "2026-01-01",
+   "status": "published",
+   "sources": [
+    "https://adverts.stjornartidindi.is/B_nr_1558_2025.pdf",
+    "https://adverts.stjornartidindi.is/B_nr_1635_2024.pdf"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "salary-e2",
+   "topic": "presumed-salary",
+   "title_is": "E(2) Stjórnandi vinnuvéla eða bifreiða, færri en 2 starfsmenn",
+   "title_en": "E(2) Machine operator or driver, fewer than 2 staff",
+   "value": 702000,
+   "unit": "ISK/month",
+   "value_2025": 652000,
+   "effective": "2026-01-01",
+   "status": "published",
+   "sources": [
+    "https://adverts.stjornartidindi.is/B_nr_1558_2025.pdf",
+    "https://adverts.stjornartidindi.is/B_nr_1635_2024.pdf"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "salary-e3",
+   "topic": "presumed-salary",
+   "title_is": "E(3) Önnur störf (ræstingar, dagforeldrar o.fl.), 2–5 starfsmenn",
+   "title_en": "E(3) Other work (cleaning, childminding etc.), 2–5 staff",
+   "value": 816000,
+   "unit": "ISK/month",
+   "value_2025": 758000,
+   "effective": "2026-01-01",
+   "status": "published",
+   "sources": [
+    "https://adverts.stjornartidindi.is/B_nr_1558_2025.pdf",
+    "https://adverts.stjornartidindi.is/B_nr_1635_2024.pdf"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "salary-e4",
+   "topic": "presumed-salary",
+   "title_is": "E(4) Önnur störf (ræstingar, dagforeldrar o.fl.), færri en 2 starfsmenn",
+   "title_en": "E(4) Other work (cleaning, childminding etc.), fewer than 2 staff",
+   "value": 651000,
+   "unit": "ISK/month",
+   "value_2025": 604000,
+   "effective": "2026-01-01",
+   "status": "published",
+   "sources": [
+    "https://adverts.stjornartidindi.is/B_nr_1558_2025.pdf",
+    "https://adverts.stjornartidindi.is/B_nr_1635_2024.pdf"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "salary-e9",
+   "topic": "presumed-salary",
+   "title_is": "E(9) Störf í flokki E, fyrsta ár í fyrsta rekstri",
+   "title_en": "E(9) Category E work, first year of a first business",
+   "value": 472000,
+   "unit": "ISK/month",
+   "value_2025": 438000,
+   "effective": "2026-01-01",
+   "status": "published",
+   "sources": [
+    "https://adverts.stjornartidindi.is/B_nr_1558_2025.pdf",
+    "https://adverts.stjornartidindi.is/B_nr_1635_2024.pdf"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "salary-outside-withholding",
+   "topic": "presumed-salary",
+   "title_is": "Utan staðgreiðslu ef áætlun fyrir árið er undir",
+   "title_en": "Outside monthly withholding if the year's estimate is below",
+   "value": 700000,
+   "unit": "ISK/year",
+   "value_2025": 450000,
+   "effective": "2026-01-01",
+   "status": "published",
+   "sources": [
+    "https://adverts.stjornartidindi.is/B_nr_1558_2025.pdf",
+    "https://adverts.stjornartidindi.is/B_nr_1635_2024.pdf"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "perdiem-full-from-jan",
+   "topic": "travel",
+   "title_is": "Dagpeningar innanlands, gisting og fæði (janúar–maí 2026)",
+   "title_en": "Domestic per diem, lodging and food (January–May 2026)",
+   "value": 39700,
+   "unit": "ISK/day",
+   "value_2025": 39700,
+   "effective": "2025-10-01",
+   "status": "unchanged",
+   "sources": [
+    "https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2025/09/30/Dagpeningar-innanlands-auglysing-nr.-2-2025-gildir-fra-1.-oktober-2025/"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "perdiem-full-from-jun",
+   "topic": "travel",
+   "title_is": "Dagpeningar innanlands, gisting og fæði (júní–september 2026)",
+   "title_en": "Domestic per diem, lodging and food (June–September 2026)",
+   "value": 56400,
+   "unit": "ISK/day",
+   "value_2025": 39700,
+   "effective": "2026-06-01",
+   "status": "published",
+   "sources": [
+    "https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2026-05-31-Dagpeningar-innanlands-auglysing-nr.-1-2026-gildir-fra-1.-juni-2026",
+    "https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2025/09/30/Dagpeningar-innanlands-auglysing-nr.-2-2025-gildir-fra-1.-oktober-2025/"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "perdiem-full",
+   "topic": "travel",
+   "title_is": "Dagpeningar innanlands, gisting og fæði (frá 1. október 2026)",
+   "title_en": "Domestic per diem, lodging and food (from 1 October 2026)",
+   "value": 42100,
+   "unit": "ISK/day",
+   "value_2025": 39700,
+   "effective": "2026-10-01",
+   "status": "published",
+   "sources": [
+    "https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2026-09-30-dagpeningar-innanlands-auglysing-nr-2-2026",
+    "https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2025/09/30/Dagpeningar-innanlands-auglysing-nr.-2-2025-gildir-fra-1.-oktober-2025/"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "perdiem-lodging-from-jan",
+   "topic": "travel",
+   "title_is": "Dagpeningar innanlands, gisting (janúar–maí 2026)",
+   "title_en": "Domestic per diem, lodging (January–May 2026)",
+   "value": 22200,
+   "unit": "ISK/day",
+   "value_2025": 22200,
+   "effective": "2025-10-01",
+   "status": "unchanged",
+   "sources": [
+    "https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2025/09/30/Dagpeningar-innanlands-auglysing-nr.-2-2025-gildir-fra-1.-oktober-2025/"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "perdiem-lodging-from-jun",
+   "topic": "travel",
+   "title_is": "Dagpeningar innanlands, gisting (júní–september 2026)",
+   "title_en": "Domestic per diem, lodging (June–September 2026)",
+   "value": 38300,
+   "unit": "ISK/day",
+   "value_2025": 22200,
+   "effective": "2026-06-01",
+   "status": "published",
+   "sources": [
+    "https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2026-05-31-Dagpeningar-innanlands-auglysing-nr.-1-2026-gildir-fra-1.-juni-2026",
+    "https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2025/09/30/Dagpeningar-innanlands-auglysing-nr.-2-2025-gildir-fra-1.-oktober-2025/"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "perdiem-lodging",
+   "topic": "travel",
+   "title_is": "Dagpeningar innanlands, gisting (frá 1. október 2026)",
+   "title_en": "Domestic per diem, lodging (from 1 October 2026)",
+   "value": 23900,
+   "unit": "ISK/day",
+   "value_2025": 22200,
+   "effective": "2026-10-01",
+   "status": "published",
+   "sources": [
+    "https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2026-09-30-dagpeningar-innanlands-auglysing-nr-2-2026",
+    "https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2025/09/30/Dagpeningar-innanlands-auglysing-nr.-2-2025-gildir-fra-1.-oktober-2025/"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "perdiem-food-from-jan",
+   "topic": "travel",
+   "title_is": "Dagpeningar innanlands, fæði heilan dag, minnst 10 klst. (janúar–maí 2026)",
+   "title_en": "Domestic per diem, food, full day, 10 hours or more (January–May 2026)",
+   "value": 17500,
+   "unit": "ISK/day",
+   "value_2025": 17500,
+   "effective": "2025-10-01",
+   "status": "unchanged",
+   "sources": [
+    "https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2025/09/30/Dagpeningar-innanlands-auglysing-nr.-2-2025-gildir-fra-1.-oktober-2025/"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "perdiem-food-from-jun",
+   "topic": "travel",
+   "title_is": "Dagpeningar innanlands, fæði heilan dag, minnst 10 klst. (júní–september 2026)",
+   "title_en": "Domestic per diem, food, full day, 10 hours or more (June–September 2026)",
+   "value": 18100,
+   "unit": "ISK/day",
+   "value_2025": 17500,
+   "effective": "2026-06-01",
+   "status": "published",
+   "sources": [
+    "https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2026-05-31-Dagpeningar-innanlands-auglysing-nr.-1-2026-gildir-fra-1.-juni-2026",
+    "https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2025/09/30/Dagpeningar-innanlands-auglysing-nr.-2-2025-gildir-fra-1.-oktober-2025/"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "perdiem-food",
+   "topic": "travel",
+   "title_is": "Dagpeningar innanlands, fæði heilan dag, minnst 10 klst. (frá 1. október 2026)",
+   "title_en": "Domestic per diem, food, full day, 10 hours or more (from 1 October 2026)",
+   "value": 18200,
+   "unit": "ISK/day",
+   "value_2025": 17500,
+   "effective": "2026-10-01",
+   "status": "published",
+   "sources": [
+    "https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2026-09-30-dagpeningar-innanlands-auglysing-nr-2-2026",
+    "https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2025/09/30/Dagpeningar-innanlands-auglysing-nr.-2-2025-gildir-fra-1.-oktober-2025/"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "perdiem-food-half-from-jan",
+   "topic": "travel",
+   "title_is": "Dagpeningar innanlands, fæði hálfan dag, minnst 6 klst. (janúar–maí 2026)",
+   "title_en": "Domestic per diem, food, half day, 6 hours or more (January–May 2026)",
+   "value": 8750,
+   "unit": "ISK/day",
+   "value_2025": 8750,
+   "effective": "2025-10-01",
+   "status": "unchanged",
+   "sources": [
+    "https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2025/09/30/Dagpeningar-innanlands-auglysing-nr.-2-2025-gildir-fra-1.-oktober-2025/"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "perdiem-food-half-from-jun",
+   "topic": "travel",
+   "title_is": "Dagpeningar innanlands, fæði hálfan dag, minnst 6 klst. (júní–september 2026)",
+   "title_en": "Domestic per diem, food, half day, 6 hours or more (June–September 2026)",
+   "value": 9050,
+   "unit": "ISK/day",
+   "value_2025": 8750,
+   "effective": "2026-06-01",
+   "status": "published",
+   "sources": [
+    "https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2026-05-31-Dagpeningar-innanlands-auglysing-nr.-1-2026-gildir-fra-1.-juni-2026",
+    "https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2025/09/30/Dagpeningar-innanlands-auglysing-nr.-2-2025-gildir-fra-1.-oktober-2025/"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "perdiem-food-half",
+   "topic": "travel",
+   "title_is": "Dagpeningar innanlands, fæði hálfan dag, minnst 6 klst. (frá 1. október 2026)",
+   "title_en": "Domestic per diem, food, half day, 6 hours or more (from 1 October 2026)",
+   "value": 9100,
+   "unit": "ISK/day",
+   "value_2025": 8750,
+   "effective": "2026-10-01",
+   "status": "published",
+   "sources": [
+    "https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2026-09-30-dagpeningar-innanlands-auglysing-nr-2-2026",
+    "https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2025/09/30/Dagpeningar-innanlands-auglysing-nr.-2-2025-gildir-fra-1.-oktober-2025/"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "mileage-1-from-jan",
+   "topic": "travel",
+   "title_is": "Akstursgjald ríkisins, fyrstu 10.000 km (janúar–maí 2026)",
+   "title_en": "State mileage rate, first 10,000 km (January–May 2026)",
+   "value": 144,
+   "unit": "ISK/km",
+   "value_2025": 144,
+   "effective": "2025-10-01",
+   "status": "unchanged",
+   "sources": [
+    "https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2025/10/02/Akstursgjald-rikisstarfsmanna-auglysing-nr.-1-2025/"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "mileage-1",
+   "topic": "travel",
+   "title_is": "Akstursgjald ríkisins, fyrstu 10.000 km (frá 1. júní 2026)",
+   "title_en": "State mileage rate, first 10,000 km (from 1 June 2026)",
+   "value": 150,
+   "unit": "ISK/km",
+   "value_2025": 144,
+   "effective": "2026-06-01",
+   "status": "published",
+   "sources": [
+    "https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2026/05/31/Akstursgjald-rikisstarfsmanna-auglysing-nr.-1-2026/",
+    "https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2025/10/02/Akstursgjald-rikisstarfsmanna-auglysing-nr.-1-2025/"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "mileage-2-from-jan",
+   "topic": "travel",
+   "title_is": "Akstursgjald ríkisins, 10.000–20.000 km (janúar–maí 2026)",
+   "title_en": "State mileage rate, 10,000–20,000 km (January–May 2026)",
+   "value": 130,
+   "unit": "ISK/km",
+   "value_2025": 130,
+   "effective": "2025-10-01",
+   "status": "unchanged",
+   "sources": [
+    "https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2025/10/02/Akstursgjald-rikisstarfsmanna-auglysing-nr.-1-2025/"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "mileage-2",
+   "topic": "travel",
+   "title_is": "Akstursgjald ríkisins, 10.000–20.000 km (frá 1. júní 2026)",
+   "title_en": "State mileage rate, 10,000–20,000 km (from 1 June 2026)",
+   "value": 135,
+   "unit": "ISK/km",
+   "value_2025": 130,
+   "effective": "2026-06-01",
+   "status": "published",
+   "sources": [
+    "https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2026/05/31/Akstursgjald-rikisstarfsmanna-auglysing-nr.-1-2026/",
+    "https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2025/10/02/Akstursgjald-rikisstarfsmanna-auglysing-nr.-1-2025/"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "mileage-3-from-jan",
+   "topic": "travel",
+   "title_is": "Akstursgjald ríkisins, yfir 20.000 km (janúar–maí 2026)",
+   "title_en": "State mileage rate, above 20,000 km (January–May 2026)",
+   "value": 115,
+   "unit": "ISK/km",
+   "value_2025": 115,
+   "effective": "2025-10-01",
+   "status": "unchanged",
+   "sources": [
+    "https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2025/10/02/Akstursgjald-rikisstarfsmanna-auglysing-nr.-1-2025/"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "mileage-3",
+   "topic": "travel",
+   "title_is": "Akstursgjald ríkisins, yfir 20.000 km (frá 1. júní 2026)",
+   "title_en": "State mileage rate, above 20,000 km (from 1 June 2026)",
+   "value": 120,
+   "unit": "ISK/km",
+   "value_2025": 115,
+   "effective": "2026-06-01",
+   "status": "published",
+   "sources": [
+    "https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2026/05/31/Akstursgjald-rikisstarfsmanna-auglysing-nr.-1-2026/",
+    "https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2025/10/02/Akstursgjald-rikisstarfsmanna-auglysing-nr.-1-2025/"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "mileage-deduction",
+   "topic": "travel",
+   "title_is": "Frádráttur á móti ökutækjastyrk, akstur að 1.000 km",
+   "title_en": "Deduction against a car allowance, up to 1,000 km",
+   "value": 142,
+   "unit": "ISK/km",
+   "value_2025": 141,
+   "effective": "2026-01-01",
+   "status": "enacted",
+   "sources": [
+    "https://adverts.stjornartidindi.is/B_nr_1559_2025.pdf",
+    "https://island.is/okutaekjastyrkur-og-fradrattur",
+    "https://adverts.stjornartidindi.is/B_nr_1674_2024.pdf"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "km-charge",
+   "topic": "travel",
+   "title_is": "Kílómetragjald, bílar að 3.500 kg",
+   "title_en": "Kilometre charge, vehicles up to 3,500 kg",
+   "value": 6.95,
+   "unit": "ISK/km",
+   "value_2025": null,
+   "effective": "2026-01-01",
+   "status": "enacted",
+   "sources": [
+    "https://adverts.stjornartidindi.is/A_nr_100_2025.pdf",
+    "https://adverts.stjornartidindi.is/A_nr_101_2023.pdf",
+    "https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2025/12/23/Skattabreytingar-a-arinu-2026/",
+    "https://web.archive.org/web/20260930071123/https://www.skatturinn.is/einstaklingar/skattar-og-gjold/kilometragjald/",
+    "https://island.is/kilometragjald"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "benefit-car",
+   "topic": "benefits",
+   "title_is": "Bifreiðahlunnindi, jarðefnaeldsneyti, af kaupverði",
+   "title_en": "Car benefit, fossil fuel, of purchase price",
+   "value": 28,
+   "unit": "percent",
+   "value_2025": 28,
+   "effective": "2026-01-01",
+   "status": "enacted",
+   "sources": [
+    "https://adverts.stjornartidindi.is/B_nr_1559_2025.pdf",
+    "https://adverts.stjornartidindi.is/B_nr_1674_2024.pdf"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "benefit-car-clean",
+   "topic": "benefits",
+   "title_is": "Bifreiðahlunnindi, rafmagn, vetni eða metan, af kaupverði",
+   "title_en": "Car benefit, electric, hydrogen or methane, of purchase price",
+   "value": 20,
+   "unit": "percent",
+   "value_2025": 20,
+   "effective": "2026-01-01",
+   "status": "enacted",
+   "sources": [
+    "https://adverts.stjornartidindi.is/B_nr_1559_2025.pdf",
+    "https://adverts.stjornartidindi.is/B_nr_1674_2024.pdf"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "benefit-fitness",
+   "topic": "benefits",
+   "title_is": "Líkamsrækt, skattfrjálst",
+   "title_en": "Fitness grant, tax-free",
+   "value": 85000,
+   "unit": "ISK/year",
+   "value_2025": 81000,
+   "effective": "2026-01-01",
+   "status": "enacted",
+   "sources": [
+    "https://adverts.stjornartidindi.is/B_nr_1559_2025.pdf",
+    "https://adverts.stjornartidindi.is/B_nr_1674_2024.pdf"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "benefit-events",
+   "topic": "benefits",
+   "title_is": "Viðburðir og gjafir til starfsmanna, skattfrjálst",
+   "title_en": "Staff events and gifts, tax-free",
+   "value": 192000,
+   "unit": "ISK/year",
+   "value_2025": 185000,
+   "effective": "2026-01-01",
+   "status": "enacted",
+   "sources": [
+    "https://adverts.stjornartidindi.is/B_nr_1559_2025.pdf",
+    "https://adverts.stjornartidindi.is/B_nr_1674_2024.pdf"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "benefit-commuting",
+   "topic": "benefits",
+   "title_is": "Vistvænn ferðamáti, skattfrjálst",
+   "title_en": "Green commuting, tax-free",
+   "value": 11500,
+   "unit": "ISK/month",
+   "value_2025": 11000,
+   "effective": "2026-01-01",
+   "status": "enacted",
+   "sources": [
+    "https://adverts.stjornartidindi.is/B_nr_1559_2025.pdf",
+    "https://adverts.stjornartidindi.is/B_nr_1674_2024.pdf"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "cit-company",
+   "topic": "company",
+   "title_is": "Tekjuskattur ehf. og hf.",
+   "title_en": "Income tax, ehf. and hf.",
+   "value": 20,
+   "unit": "percent",
+   "value_2025": 20,
+   "effective": null,
+   "status": "unchanged",
+   "sources": [
+    "https://web.archive.org/web/20261014001422/https://www.skatturinn.is/einstaklingar/helstutolur/2026/",
+    "https://web.archive.org/web/20251016220032/https://www.skatturinn.is/atvinnurekstur/helstutolur/2025",
+    "https://www.stjornarradid.is/verkefni/efnahagsmal/tekjur-rikissjods/skattar-og-thjonustugjold-vegna-atvinnurekstrar/tekjuskattur/",
+    "https://www.stjornarradid.is/verkefni/opinber-fjarmal/fjarlog/fjarlog-fyrir-arid-2026/greinargerd/kafli/4-tekjur-a1-hluta-rikissjods/"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "cit-partnership",
+   "topic": "company",
+   "title_is": "Tekjuskattur sf. og slf. sem eru sjálfstæðir skattaðilar",
+   "title_en": "Income tax, sf. and slf. taxed as entities",
+   "value": 37.6,
+   "unit": "percent",
+   "value_2025": 37.6,
+   "effective": null,
+   "status": "unchanged",
+   "sources": [
+    "https://web.archive.org/web/20261014001422/https://www.skatturinn.is/einstaklingar/helstutolur/2026/",
+    "https://web.archive.org/web/20251016220032/https://www.skatturinn.is/atvinnurekstur/helstutolur/2025",
+    "https://www.stjornarradid.is/verkefni/efnahagsmal/tekjur-rikissjods/skattar-og-thjonustugjold-vegna-atvinnurekstrar/tekjuskattur/",
+    "https://web.archive.org/web/20260929104930/https://www.skatturinn.is/atvinnurekstur/framtal-og-alagning/alagningarsedill-og-forsendur/2026/"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "capital-income",
+   "topic": "company",
+   "title_is": "Fjármagnstekjuskattur einstaklinga",
+   "title_en": "Capital income tax, individuals",
+   "value": 22,
+   "unit": "percent",
+   "value_2025": 22,
+   "effective": null,
+   "status": "unchanged",
+   "sources": [
+    "https://web.archive.org/web/20261014001422/https://www.skatturinn.is/einstaklingar/helstutolur/2026/",
+    "https://web.archive.org/web/20251016213930/https://www.skatturinn.is/einstaklingar/helstutolur/2025",
+    "https://www.stjornarradid.is/verkefni/efnahagsmal/tekjur-rikissjods/skattar-og-thjonustugjold-einstaklinga/fjarmagnstekjuskattur/"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "capital-income-allowance",
+   "topic": "company",
+   "title_is": "Frítekjumark fjármagnstekna",
+   "title_en": "Capital income allowance",
+   "value": 300000,
+   "unit": "ISK/year",
+   "value_2025": 300000,
+   "effective": null,
+   "status": "unchanged",
+   "sources": [
+    "https://web.archive.org/web/20261014001422/https://www.skatturinn.is/einstaklingar/helstutolur/2026/",
+    "https://web.archive.org/web/20251016213930/https://www.skatturinn.is/einstaklingar/helstutolur/2025",
+    "https://www.stjornarradid.is/verkefni/opinber-fjarmal/fjarlog/fjarlog-fyrir-arid-2027/greinargerd/kafli/4-tekjur-a1-hluta-rikissjods/"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "accounts-micro-assets",
+   "topic": "accounts",
+   "title_is": "Örfélag, heildareignir",
+   "title_en": "Micro-company, total assets",
+   "value": 50000000,
+   "unit": "ISK",
+   "value_2025": 20000000,
+   "effective": "2026-01-01",
+   "status": "enacted",
+   "sources": [
+    "https://adverts.stjornartidindi.is/A_nr_100_2026.pdf"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "accounts-micro-turnover",
+   "topic": "accounts",
+   "title_is": "Örfélag, hrein velta",
+   "title_en": "Micro-company, net turnover",
+   "value": 100000000,
+   "unit": "ISK",
+   "value_2025": 40000000,
+   "effective": "2026-01-01",
+   "status": "enacted",
+   "sources": [
+    "https://adverts.stjornartidindi.is/A_nr_100_2026.pdf"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "accounts-small-assets",
+   "topic": "accounts",
+   "title_is": "Lítið félag, heildareignir",
+   "title_en": "Small company, total assets",
+   "value": 750000000,
+   "unit": "ISK",
+   "value_2025": 600000000,
+   "effective": "2026-01-01",
+   "status": "enacted",
+   "sources": [
+    "https://adverts.stjornartidindi.is/A_nr_100_2026.pdf"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "accounts-small-turnover",
+   "topic": "accounts",
+   "title_is": "Lítið félag, hrein velta",
+   "title_en": "Small company, net turnover",
+   "value": 1500000000,
+   "unit": "ISK",
+   "value_2025": 1200000000,
+   "effective": "2026-01-01",
+   "status": "enacted",
+   "sources": [
+    "https://adverts.stjornartidindi.is/A_nr_100_2026.pdf"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "accounts-audit-assets",
+   "topic": "accounts",
+   "title_is": "Endurskoðunarmörk, heildareignir",
+   "title_en": "Audit limit, total assets",
+   "value": 250000000,
+   "unit": "ISK",
+   "value_2025": 200000000,
+   "effective": "2026-01-01",
+   "status": "enacted",
+   "sources": [
+    "https://adverts.stjornartidindi.is/A_nr_100_2026.pdf"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "accounts-audit-turnover",
+   "topic": "accounts",
+   "title_is": "Endurskoðunarmörk, hrein velta",
+   "title_en": "Audit limit, net turnover",
+   "value": 500000000,
+   "unit": "ISK",
+   "value_2025": 400000000,
+   "effective": "2026-01-01",
+   "status": "enacted",
+   "sources": [
+    "https://adverts.stjornartidindi.is/A_nr_100_2026.pdf"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "deadline-information-returns",
+   "topic": "deadlines",
+   "title_is": "Launamiðar, verktakamiðar og hlutafjármiðar vegna 2025",
+   "title_en": "Information returns for 2025 (wages, contractors, shares)",
+   "value": "2026-01-20",
+   "unit": "date",
+   "value_2025": "2025-01-20",
+   "effective": "2026-01-01",
+   "status": "published",
+   "sources": [
+    "https://adverts.stjornartidindi.is/B_nr_1385_2025.pdf",
+    "https://island.is/stjornartidindi/nr/a710cf63-fce2-4faf-b201-c096d156a26d",
+    "https://web.archive.org/web/20260712112659/https://www.skatturinn.is/um-rsk/skattadagatal/2026/"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "deadline-dividend-withholding",
+   "topic": "deadlines",
+   "title_is": "Staðgreiðsla af arði sem var greiddur í október–desember 2025",
+   "title_en": "Tax withheld on dividends paid in October–December 2025",
+   "value": "2026-01-20",
+   "unit": "date",
+   "value_2025": "2025-01-20",
+   "effective": "2026-01-01",
+   "status": "unchanged",
+   "sources": [
+    "https://web.archive.org/web/20260712112659/https://www.skatturinn.is/um-rsk/skattadagatal/2026/",
+    "https://web.archive.org/web/20260312020817/https://www.skatturinn.is/um-rsk/skattadagatal/2025/",
+    "https://web.archive.org/web/20260831122630/https://www.althingi.is/lagas/nuna/1996094.html"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "deadline-vat-annual",
+   "topic": "deadlines",
+   "title_is": "Ársskil VSK vegna 2025",
+   "title_en": "Annual VAT return for 2025",
+   "value": "2026-02-05",
+   "unit": "date",
+   "value_2025": "2025-02-05",
+   "effective": "2026-01-01",
+   "status": "unchanged",
+   "sources": [
+    "https://web.archive.org/web/20260712112659/https://www.skatturinn.is/um-rsk/skattadagatal/2026/",
+    "https://web.archive.org/web/20260312020817/https://www.skatturinn.is/um-rsk/skattadagatal/2025/",
+    "https://files.reglugerd.is/pdf/0667-1995/current"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "deadline-vat-annual-application",
+   "topic": "deadlines",
+   "title_is": "Umsókn um ársskil VSK þarf að berast fyrir",
+   "title_en": "Apply for annual VAT filing before",
+   "value": "2026-02-15",
+   "unit": "date",
+   "value_2025": "2025-02-15",
+   "effective": "2026-01-01",
+   "status": "unchanged",
+   "sources": [
+    "https://files.reglugerd.is/pdf/0667-1995/current",
+    "https://web.archive.org/web/20261101110107/https://www.skatturinn.is/atvinnurekstur/virdisaukaskattur/uppgjor-og-skil/"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "deadline-return-individual",
+   "topic": "deadlines",
+   "title_is": "Skattframtal einstaklinga, líka þeirra sem eru með rekstur",
+   "title_en": "Tax return, individuals including sole traders",
+   "value": "2026-03-13",
+   "unit": "date",
+   "value_2025": "2025-03-14",
+   "effective": "2026-01-01",
+   "status": "published",
+   "sources": [
+    "https://adverts.stjornartidindi.is/B_nr_1560_2025.pdf",
+    "https://island.is/stjornartidindi/nr/1dbf3a22-2606-454c-b054-2e110dae5ac5",
+    "https://web.archive.org/web/20260712112659/https://www.skatturinn.is/um-rsk/skattadagatal/2026/"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "deadline-return-company",
+   "topic": "deadlines",
+   "title_is": "Skattframtal félaga",
+   "title_en": "Tax return, companies",
+   "value": "2026-05-31",
+   "unit": "date",
+   "value_2025": "2025-05-31",
+   "effective": "2026-01-01",
+   "status": "published",
+   "sources": [
+    "https://adverts.stjornartidindi.is/B_nr_1560_2025.pdf",
+    "https://island.is/stjornartidindi/nr/1dbf3a22-2606-454c-b054-2e110dae5ac5",
+    "https://web.archive.org/web/20260712112659/https://www.skatturinn.is/um-rsk/skattadagatal/2026/"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "deadline-annual-accounts",
+   "topic": "deadlines",
+   "title_is": "Ársreikningur 2025 til ársreikningaskrár",
+   "title_en": "Annual accounts for 2025 to the register",
+   "value": "2026-08-31",
+   "unit": "date",
+   "value_2025": "2025-08-31",
+   "effective": "2026-01-01",
+   "status": "unchanged",
+   "sources": [
+    "https://web.archive.org/web/20260831181926/https://www.althingi.is/lagas/nuna/2006003.html",
+    "https://web.archive.org/web/20260712112659/https://www.skatturinn.is/um-rsk/skattadagatal/2026/",
+    "https://web.archive.org/web/20260312020817/https://www.skatturinn.is/um-rsk/skattadagatal/2025/",
+    "https://adverts.stjornartidindi.is/A_nr_100_2026.pdf"
+   ],
+   "checked": "2026-12-24"
+  }
+ ]
+}

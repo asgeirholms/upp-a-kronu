@@ -1,0 +1,42 @@
+name: Leiðrétting á skattatölu / Tax figure correction
+description: Tala, hlutfall eða frestur er rangur eða úreltur / A figure, rate or deadline is wrong or out of date
+labels: [tax-figure]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Við breytum tölum aðeins eftir opinberri heimild. Frétt eða bloggfærsla dugar ekki. Ekki lýsa þínum eigin skattamálum hér.
+
+        We change figures only from an official source. A news story or blog post is not enough. Do not describe your own tax affairs here.
+  - type: input
+    id: figure
+    attributes:
+      label: Hvaða tala, og hvar sérðu hana? / Which figure, and where do you see it?
+      placeholder: rules/is-2027.json, "id"
+    validations:
+      required: true
+  - type: input
+    id: correct
+    attributes:
+      label: Rétt gildi og gildistaka / Correct value and the date it takes effect
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Slóð á opinbera heimild / Link to the official source
+      description: skatturinn.is, althingi.is, stjornartidindi.is, island.is eða stjornarradid.is
+      placeholder: https://www.skatturinn.is/...
+    validations:
+      required: true
+  - type: dropdown
+    id: status
+    attributes:
+      label: Staða / Status
+      options:
+        - Lögfest / Enacted
+        - Auglýst af stjórnvöldum / Published by the authorities
+        - Frumvarp, ekki samþykkt / Bill, not passed
+        - Veit ekki / Not sure
+    validations:
+      required: true

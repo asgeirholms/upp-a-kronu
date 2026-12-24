@@ -1,0 +1,55 @@
+name: Nýtt bankasnið / New bank format
+description: Biðja um stuðning við skrá úr banka eða korti / Ask for support for a bank or card export
+labels: [bank-format]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        # ⚠️ ALDREI hengja við raunverulegt yfirlit / NEVER attach a real statement
+
+        Ekki heldur yfirlit þar sem þú hefur strokað út nöfn og tölur. Skrifaðu 3–5 nýjar, tilbúnar línur með sama sniði. Allir geta lesið þetta, og afrit geta verið til þótt þú eyðir því.
+
+        Not even one where you have removed names and numbers. Write 3–5 new, invented rows in the same layout. Everyone can read this, and copies may remain after you delete it.
+  - type: input
+    id: bank
+    attributes:
+      label: Banki eða kortafyrirtæki / Bank or card issuer
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Hvar sækir þú skrána? / Where do you download the file?
+      placeholder: Netbanki > Yfirlit > Sækja > CSV
+    validations:
+      required: true
+  - type: dropdown
+    id: type
+    attributes:
+      label: Skráargerð / File type
+      options: [CSV, XLSX, XLS, XML, TXT, Annað / Other]
+    validations:
+      required: true
+  - type: textarea
+    id: sample
+    attributes:
+      label: Fyrirsagnir og 3–5 TILBÚNAR línur / Headings and 3–5 INVENTED rows
+      description: Haltu fyrirsögnum, röð dálka, dagsetningasniði og kommum óbreyttum. / Keep the headings, column order, date format and decimal separators exactly.
+      placeholder: |
+        Dagsetning;Skýring;Upphæð;Staða
+        01.02.2026;Tilbúin færsla;-1.000,50;99.000,00
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Hvað þýða dálkarnir? / What do the columns mean?
+      description: Til dæmis hvort úttekt er mínustala. / For example, whether money out is negative.
+  - type: checkboxes
+    id: safe
+    attributes:
+      label: Staðfesting / Confirmation
+      options:
+        - label: Ég bjó allar línurnar til. Engin þeirra kemur úr raunverulegu yfirliti. / I invented every row. None comes from a real statement.
+          required: true

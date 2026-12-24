@@ -1,0 +1,2 @@
+# Runtime dependency for scripts/
+requests>=2.31

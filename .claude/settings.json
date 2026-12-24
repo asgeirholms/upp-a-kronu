@@ -1,0 +1,10 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "permissions": {
+    "deny": ["Read(.env)", "Read(.token-cache*)", "Artifact"],
+    "ask": [
+      "Bash(*book_expenses*--e*)",
+      "PowerShell(*book_expenses*--e*)"
+    ]
+  }
+}
